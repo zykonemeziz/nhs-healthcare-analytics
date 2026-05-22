@@ -1,0 +1,20 @@
+Approach & Assumptions
+
+Tools Used:
+
+Python: Used for row-by-row data verification, cleaning, and primary UDA calculations.
+Excel/Google Sheets: used for structured delivery of workbooks and KPI formatting.
+AI Collaboration: Gemini, ChatGPT, and Claude Sonnet 4.6 were utilized for cross-verifying calculations, report structuring, and drafting recommendations.
+
+Key Assumptions Made:
+
+Metric Definitions: Monthly target (625) is derived from the annual contract (7,500/12). Revenue is calculated at the standard £30/UDA rate.
+Data Availability: Daily appointment metrics (DNA/Cancellation rates) are derived directly from the provided appointment dataset.
+Projection Logic: Task 5 assumes that recovered clinical time (from reduced DNAs) follows the existing average treatment profile of 3.14 UDAs per completed appointment.
+Attendance Baseline: The 12% DNA rate baseline for Task 5 is based on the practice's reported figure for the full period.
+What I Would Do With More Time:
+
+Seasonality Analysis: Obtain a rolling 12-month appointment dataset to better understand holiday-related dips (e.g., December) vs. structural capacity issues.
+Patient Segmentation: Segment DNA and cancellation rates by patient category (e.g., new vs. existing) to tailor the reminder system logic more effectively.
+Recall Compliance Deep Dive: Cross-reference 12-month recall intervals with clinical risk categories (NICE guidelines) to ensure the recovery plan maintains clinical excellence.
+Dentist Capacity Modeling: Build a chair-time utilization model for each dentist to identify surgery-flow bottlenecks that impact UDA volume.
